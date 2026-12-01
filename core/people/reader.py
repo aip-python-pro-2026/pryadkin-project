@@ -6,6 +6,9 @@ if TYPE_CHECKING:
 
 
 class Reader(Person):
+    def hours(self):
+        return 50
+
     def __init__(
         self,
         name: str,
